@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="ALLHAQQ — One World. Every Need. Discover shopping, technology, education, food, travel and more in one place.">
+<title>ALLHAQQ — One World. Every Need.</title>
+<style>
+:root{--ink:#14231f;--muted:#65736e;--green:#0b6b52;--green2:#0f8a68;--mint:#e9f5ef;--gold:#d9ad58;--paper:#fbfcfa;--line:#e6ece8}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;color:var(--ink);background:var(--paper)}
+a{text-decoration:none;color:inherit}.wrap{width:min(1160px,92%);margin:auto}
+header{height:76px;display:flex;align-items:center;border-bottom:1px solid var(--line);background:#fff;position:sticky;top:0;z-index:10}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{font-weight:900;font-size:25px;letter-spacing:1.4px;color:var(--green)}.brand span{color:var(--gold)}
+.links{display:flex;gap:27px;color:#42524c;font-size:14px}.links a:hover{color:var(--green)}
+.actions{display:flex;align-items:center;gap:12px}.btn{border:0;border-radius:999px;padding:12px 19px;background:var(--green);color:white;font-weight:700;cursor:pointer}.btn:hover{background:#084e3e}.btn-outline{background:white;color:var(--green);border:1px solid #b8d2c6}.menu{display:none;background:none;border:0;font-size:25px;color:var(--green)}
+.hero{padding:76px 0 65px;background:radial-gradient(circle at 85% 20%,#dcefe5 0,transparent 31%),linear-gradient(120deg,#f5faf6,#fff 65%);overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:48px}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;background:#e5f2eb;color:var(--green);padding:8px 13px;border-radius:99px;font-size:12px;font-weight:800;letter-spacing:1px;text-transform:uppercase}
+h1{font-size:clamp(43px,6vw,70px);line-height:1.02;letter-spacing:-2.8px;margin:22px 0 18px}.hero h1 em{font-style:normal;color:var(--green)}
+.lead{font-size:18px;line-height:1.7;color:var(--muted);max-width:590px;margin:0 0 28px}.hero-buttons{display:flex;gap:12px;flex-wrap:wrap}.trust{display:flex;gap:20px;margin-top:34px;color:#63736b;font-size:13px;flex-wrap:wrap}.trust b{color:var(--green)}
+.visual{background:#fff;border:1px solid var(--line);border-radius:28px;padding:22px;box-shadow:0 25px 70px #174a3514;transform:rotate(1deg)}
+.visual-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px}.visual-top strong{font-size:14px}.live{font-size:11px;color:var(--green);background:var(--mint);padding:6px 10px;border-radius:99px}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:12px}.tile{border-radius:18px;padding:18px;min-height:118px;background:#f4f8f5}.tile:nth-child(2){background:#f8f3e9}.tile:nth-child(3){background:#edf3fa}.tile:nth-child(4){background:#f5eff8}.ico{font-size:25px}.tile b{display:block;margin-top:12px;font-size:14px}.tile small{color:var(--muted);font-size:11px}
+.section{padding:72px 0}.section-head{text-align:center;max-width:650px;margin:0 auto 36px}.kicker{color:var(--green);font-weight:800;font-size:12px;letter-spacing:1.5px;text-transform:uppercase}.section h2{font-size:clamp(30px,4vw,43px);letter-spacing:-1.4px;margin:10px 0}.section-head p{color:var(--muted);line-height:1.7;margin:0}
+.services{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.service{background:white;border:1px solid var(--line);border-radius:18px;padding:22px;transition:.2s}.service:hover{transform:translateY(-4px);box-shadow:0 14px 35px #173e2a10;border-color:#b7d5c6}.service .icon{width:46px;height:46px;display:grid;place-items:center;border-radius:14px;background:var(--mint);font-size:23px}.service h3{font-size:16px;margin:16px 0 7px}.service p{font-size:13px;line-height:1.6;color:var(--muted);margin:0}
+.promise{background:#123d32;color:white;padding:58px 0}.promise-grid{display:flex;align-items:center;justify-content:space-between;gap:30px}.promise h2{font-size:clamp(28px,4vw,42px);margin:8px 0}.promise p{color:#c5d9d0;max-width:620px;line-height:1.7}.promise .btn{background:#fff;color:var(--green);white-space:nowrap}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.step{padding:24px;border-left:3px solid var(--gold);background:#fff;border-radius:0 16px 16px 0}.step strong{font-size:13px;color:var(--green)}.step h3{margin:10px 0 7px}.step p{margin:0;color:var(--muted);font-size:13px;line-height:1.6}
+footer{background:#0b2922;color:white;padding:42px 0 22px}.foot{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap}.foot p{color:#b7cbc2;max-width:420px;line-height:1.7;font-size:13px}.foot-links{display:flex;gap:20px;flex-wrap:wrap;color:#d5e2dc;font-size:13px}.copy{border-top:1px solid #ffffff24;margin-top:30px;padding-top:18px;color:#9eb5aa;font-size:12px}
+.notice{font-size:12px;color:#718079;margin-top:18px}
+@media(max-width:850px){.links{display:none}.links.show{display:flex;position:absolute;top:66px;left:0;right:0;background:#fff;padding:18px 4%;flex-direction:column;border-bottom:1px solid var(--line)}.menu{display:block}.hero-grid{grid-template-columns:1fr;gap:36px}.visual{max-width:560px}.services{grid-template-columns:repeat(2,1fr)}.promise-grid{align-items:flex-start;flex-direction:column}.steps{grid-template-columns:1fr}}
+@media(max-width:520px){header{height:66px}.brand{font-size:22px}.actions .btn-outline{display:none}.hero{padding:54px 0 48px}h1{letter-spacing:-1.7px}.lead{font-size:16px}.section{padding:55px 0}.services{gap:10px}.service{padding:16px}.service h3{font-size:14px}.tile{padding:14px;min-height:108px}.visual{padding:15px}.trust{gap:10px}.foot{flex-direction:column}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#home" aria-label="ALLHAQQ home">ALL<span>HAQQ</span></a>
+    <nav class="links" aria-label="Main navigation">
+      <a href="#home" data-en="Home" data-bn="হোম">Home</a><a href="#services" data-en="Explore services" data-bn="সেবাসমূহ">Explore services</a><a href="#about" data-en="About" data-bn="আমাদের সম্পর্কে">About</a><a href="#contact" data-en="Contact" data-bn="যোগাযোগ">Contact</a>
+    </nav>
+    <div class="actions"><button class="btn btn-outline" id="langToggle" type="button" onclick="toggleLanguage()">বাংলা</button><a class="btn btn-outline" href="#services" data-en="Explore" data-bn="ঘুরে দেখুন">Explore</a><a class="btn" href="#contact" data-en="Get started" data-bn="শুরু করুন">Get started</a><button class="menu" aria-label="Open menu" onclick="document.querySelector('.links').classList.toggle('show')">☰</button></div>
+  </div>
+</header>
+<main>
+<section class="hero" id="home">
+ <div class="wrap hero-grid">
+  <div>
+   <div class="eyebrow" data-en="🌍 One world. Every need." data-bn="🌍 এক পৃথিবী। সবার প্রয়োজন।">🌍 One world. Every need.</div>
+   <h1 data-en="Your world,<br><em>all in one place.</em>" data-bn="আপনার পৃথিবী,<br><em>সবকিছু এক জায়গায়।</em>">Your world,<br><em>all in one place.</em></h1>
+   <p class="lead" data-en="Discover a simpler way to access the things that matter in everyday life. Shopping, learning, technology, food, travel and more — connected through one growing platform." data-bn="দৈনন্দিন জীবনের প্রয়োজনীয় বিষয়গুলো সহজে খুঁজে নিন। কেনাকাটা, শিক্ষা, প্রযুক্তি, খাবার, ভ্রমণসহ আরও অনেক কিছু—একটি ক্রমবর্ধমান প্ল্যাটফর্মে।">Discover a simpler way to access the things that matter in everyday life. Shopping, learning, technology, food, travel and more — connected through one growing platform.</p>
+   <div class="hero-buttons"><a class="btn" href="#services" data-en="Explore ALLHAQQ →" data-bn="ALLHAQQ ঘুরে দেখুন →">Explore ALLHAQQ →</a><a class="btn btn-outline" href="#about" data-en="Our vision" data-bn="আমাদের লক্ষ্য">Our vision</a></div>
+   <div class="trust"><span data-en="✓ Everyday essentials" data-bn="✓ দৈনন্দিন প্রয়োজন">✓ Everyday essentials</span><span data-en="✓ Useful digital services" data-bn="✓ প্রয়োজনীয় ডিজিটাল সেবা">✓ Useful digital services</span><span data-en="✓ Built to grow globally" data-bn="✓ বিশ্বব্যাপী সম্প্রসারণের লক্ষ্য">✓ Built to grow globally</span></div>
+  </div>
+  <div class="visual" aria-label="A preview of ALLHAQQ services">
+   <div class="visual-top"><strong>Explore your world</strong><span class="live">● Platform vision</span></div>
+   <div class="tiles">
+    <div class="tile"><span class="ico">🛍️</span><b>Shopping</b><small>Products for everyday life</small></div>
+    <div class="tile"><span class="ico">💻</span><b>Technology</b><small>Tools for a smarter life</small></div>
+    <div class="tile"><span class="ico">📚</span><b>Education</b><small>Learn and grow</small></div>
+    <div class="tile"><span class="ico">✈️</span><b>Travel</b><small>Discover new places</small></div>
+   </div>
+  </div>
+ </div>
+</section>
+<section class="section" id="services">
+ <div class="wrap">
+  <div class="section-head"><div class="kicker" data-en="One platform, many possibilities" data-bn="এক প্ল্যাটফর্মে অনেক সম্ভাবনা">One platform, many possibilities</div><h2 data-en="Everything you need, connected." data-bn="আপনার প্রয়োজনীয় সবকিছু, একসঙ্গে।">Everything you need, connected.</h2><p data-en="ALLHAQQ is being planned as a multi-service destination. Explore the areas we aim to bring together." data-bn="ALLHAQQ-কে একটি বহুমুখী সেবা-কেন্দ্র হিসেবে গড়ে তোলার পরিকল্পনা করা হচ্ছে। যেসব সেবা এক জায়গায় আনার লক্ষ্য রয়েছে, সেগুলো দেখুন।">ALLHAQQ is being planned as a multi-service destination. Explore the areas we aim to bring together.</p></div>
+  <div class="services">
+   <article class="service"><div class="icon">🛒</div><h3 data-en="Shopping" data-bn="কেনাকাটা">Shopping</h3><p data-en="Discover useful products, daily essentials and more." data-bn="প্রয়োজনীয় পণ্য, দৈনন্দিন সামগ্রী এবং আরও অনেক কিছু খুঁজুন।">Discover useful products, daily essentials and more.</p></article>
+   <article class="service"><div class="icon">📱</div><h3 data-en="Technology" data-bn="প্রযুক্তি">Technology</h3><p data-en="Explore gadgets, digital tools and smart solutions." data-bn="গ্যাজেট, ডিজিটাল টুল ও স্মার্ট সমাধান ঘুরে দেখুন।">Explore gadgets, digital tools and smart solutions.</p></article>
+   <article class="service"><div class="icon">🎓</div><h3 data-en="Education" data-bn="শিক্ষা">Education</h3><p data-en="Find learning resources and opportunities to grow." data-bn="শেখার উপকরণ ও এগিয়ে যাওয়ার সুযোগ খুঁজুন।">Find learning resources and opportunities to grow.</p></article>
+   <article class="service"><div class="icon">🍎</div><h3 data-en="Food & Grocery" data-bn="খাবার ও মুদি">Food & Grocery</h3><p data-en="Make everyday food and grocery needs easier." data-bn="খাবার ও নিত্যপ্রয়োজনীয় বাজারের কাজ সহজ করুন।">Make everyday food and grocery needs easier.</p></article>
+   <article class="service"><div class="icon">💳</div><h3 data-en="Finance" data-bn="অর্থসেবা">Finance</h3><p data-en="Access helpful financial information and services." data-bn="প্রয়োজনীয় আর্থিক তথ্য ও সেবা খুঁজুন।">Access helpful financial information and services.</p></article>
+   <article class="service"><div class="icon">❤️</div><h3 data-en="Health" data-bn="স্বাস্থ্য">Health</h3><p data-en="Find trusted health information and wellness resources." data-bn="বিশ্বস্ত স্বাস্থ্যতথ্য ও সুস্থতার উপকরণ খুঁজুন।">Find trusted health information and wellness resources.</p></article>
+   <article class="service"><div class="icon">🧳</div><h3 data-en="Travel" data-bn="ভ্রমণ">Travel</h3><p data-en="Plan journeys and discover places around the world." data-bn="ভ্রমণের পরিকল্পনা করুন এবং নতুন জায়গা আবিষ্কার করুন।">Plan journeys and discover places around the world.</p></article>
+   <article class="service"><div class="icon">💼</div><h3 data-en="Jobs & Careers" data-bn="চাকরি ও ক্যারিয়ার">Jobs & Careers</h3><p data-en="Explore career resources and job opportunities." data-bn="ক্যারিয়ার-সংক্রান্ত তথ্য ও চাকরির সুযোগ খুঁজুন।">Explore career resources and job opportunities.</p></article>
+   <article class="service"><div class="icon">✨</div><h3 data-en="AI Services" data-bn="এআই সেবা">AI Services</h3><p data-en="Use emerging AI tools to work, create and learn." data-bn="কাজ, সৃজন ও শেখার জন্য আধুনিক এআই টুল ব্যবহার করুন।">Use emerging AI tools to work, create and learn.</p></article>
+   <article class="service"><div class="icon">🎬</div><h3 data-en="Entertainment" data-bn="বিনোদন">Entertainment</h3><p data-en="Discover content and experiences for your free time." data-bn="অবসর সময়ের জন্য কনটেন্ট ও অভিজ্ঞতা আবিষ্কার করুন।">Discover content and experiences for your free time.</p></article>
+   <article class="service"><div class="icon">🏠</div><h3 data-en="Home & Living" data-bn="ঘর ও জীবনযাপন">Home & Living</h3><p data-en="Ideas and essentials for a more comfortable home." data-bn="আরও স্বাচ্ছন্দ্যময় ঘরের জন্য প্রয়োজনীয় পণ্য ও ধারণা।">Ideas and essentials for a more comfortable home.</p></article>
+   <article class="service"><div class="icon">🤝</div><h3 data-en="More services" data-bn="আরও সেবা">More services</h3><p data-en="A growing ecosystem shaped around people's needs." data-bn="মানুষের প্রয়োজন অনুযায়ী গড়ে ওঠা একটি সম্প্রসারণশীল ইকোসিস্টেম।">A growing ecosystem shaped around people's needs.</p></article>
+  </div>
+ </div>
+</section>
+<section class="promise" id="about">
+ <div class="wrap promise-grid"><div><div class="kicker" style="color:#e6c47f" data-en="Our vision" data-bn="আমাদের লক্ষ্য">Our vision</div><h2 data-en="A world of possibilities.<br>One place to begin." data-bn="সম্ভাবনার এক পৃথিবী।<br>শুরু হোক এক জায়গা থেকে।">A world of possibilities.<br>One place to begin.</h2><p data-en="We believe useful services should be easier to discover and access. ALLHAQQ starts with a simple idea: bring more of everyday life together in one convenient digital destination." data-bn="আমরা বিশ্বাস করি, প্রয়োজনীয় সেবা খুঁজে পাওয়া ও ব্যবহার করা আরও সহজ হওয়া উচিত। দৈনন্দিন জীবনের নানা প্রয়োজনকে একটি সুবিধাজনক ডিজিটাল প্ল্যাটফর্মে একত্র করার ভাবনা থেকেই ALLHAQQ-এর শুরু।">We believe useful services should be easier to discover and access. ALLHAQQ starts with a simple idea: bring more of everyday life together in one convenient digital destination.</p></div><a class="btn" href="#contact" data-en="Be part of the journey →" data-bn="আমাদের যাত্রার অংশ হোন →">Be part of the journey →</a></div>
+</section>
+<section class="section">
+ <div class="wrap"><div class="section-head"><div class="kicker" data-en="The journey" data-bn="আমাদের যাত্রা">The journey</div><h2 data-en="Starting with a clear vision." data-bn="স্পষ্ট লক্ষ্য নিয়ে শুরু।">Starting with a clear vision.</h2><p data-en="We will build ALLHAQQ step by step, focusing on useful services and a reliable experience." data-bn="প্রয়োজনীয় সেবা ও নির্ভরযোগ্য অভিজ্ঞতার ওপর গুরুত্ব দিয়ে ধাপে ধাপে ALLHAQQ তৈরি করা হবে।">We will build ALLHAQQ step by step, focusing on useful services and a reliable experience.</p></div>
+  <div class="steps"><div class="step"><strong>01 — START</strong><h3>Build the foundation</h3><p>Create a clear, fast and mobile-friendly home for the ALLHAQQ brand.</p></div><div class="step"><strong>02 — LAUNCH</strong><h3>Introduce useful services</h3><p>Start with selected services, then improve them using real customer feedback.</p></div><div class="step"><strong>03 — EXPAND</strong><h3>Grow the ecosystem</h3><p>Bring more categories, partners and markets together over time.</p></div></div>
+ </div>
+</section>
+</main>
+<footer id="contact">
+ <div class="wrap"><div class="foot"><div><a class="brand" href="#home" style="color:#fff">ALL<span>HAQQ</span></a><p>One World. Every Need. A growing digital destination designed around the needs of everyday life.</p></div><div><strong>Explore</strong><div class="foot-links" style="margin-top:14px"><a href="#services">Services</a><a href="#about">Our vision</a><a href="mailto:hello@allhaqq.com">Email us</a></div></div></div>
+ <div class="copy">© <span id="year"></span> ALLHAQQ. All rights reserved. <span style="float:right">A vision in progress.</span></div>
+ <div class="notice" data-en="Note: This is an initial website concept. Listed services are planned categories, not currently active services." data-bn="নোট: এটি ওয়েবসাইটের প্রাথমিক ধারণামূলক সংস্করণ। তালিকাভুক্ত সেবাগুলো ভবিষ্যৎ পরিকল্পনা; এখনো চালু হয়নি।">Note: This is an initial website concept. Listed services are planned categories, not currently active services.</div>
+ </div>
+</footer>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+let currentLanguage = 'en';
+function toggleLanguage(){
+  currentLanguage = currentLanguage === 'en' ? 'bn' : 'en';
+  document.documentElement.lang = currentLanguage;
+  document.querySelectorAll('[data-en][data-bn]').forEach(el=>{
+    el.innerHTML = el.getAttribute('data-' + currentLanguage);
+  });
+  document.getElementById('langToggle').textContent = currentLanguage === 'en' ? 'বাংলা' : 'English';
+}
+</script>
+</body>
+</html>
